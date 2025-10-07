@@ -1,3 +1,5 @@
+Scoring: 1 (Poor) → 5 (Excellent)
+
 | Criteria / Framework    | Flutter                                           | React Native                                  | .NET MAUI                                         | Avalonia                                   | Uno Platform                                   | Qt/QML                                  |
 |-------------------------|---------------------------------------------------|-----------------------------------------------|---------------------------------------------------|--------------------------------------------|------------------------------------------------|-----------------------------------------|
 | Plugin Maturity         | 5️⃣  Huge ecosystem, well-maintained              | 5️⃣  Massive NPM ecosystem                    | 3️⃣  Growing, but gaps exist                      | 2️⃣  Niche, fewer plugins                  | 3️⃣  Decent, but limited                       | 3️⃣  Mature, but focused on native C++  |
