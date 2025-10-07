@@ -36,3 +36,4 @@ Scoring: 1 (Poor) → 5 (Excellent)
 
 - [Choosing Between MAUI, Flutter, and Avalonia in 2025: Comprehensive Guide](https://codeautomation.ai/blogs/maui-flutter-avalonia-2025-guide)
 - [.NET MAUI, Flutter, Avalonia, or React Native: Which is Best for You?](https://www.syncfusion.com/blogs/post/cross-platform-frameworks-comparison)
+- [MAUI vs Flutter vs React vs Avalonia: A Detailed Comparison](https://dianapps.com/blog/maui-vs-flutter-vs-react-vs-avalonia/)
