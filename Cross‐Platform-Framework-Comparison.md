@@ -21,3 +21,12 @@
 - **Avalonia** is ideal if you want WPF-like control with modern styling and full desktop support. It’s especially strong for internal tools or educational platforms.
 - **Uno Platform** shines when you want to reuse UWP/XAML code across web, mobile, and desktop—great for long-term maintainability.
 - **Qt/QML** is powerful but more common in embedded systems and industrial-grade apps. Might be overkill unless you're targeting hardware integration.
+
+---
+
+## References
+
+- [Which Framework Should You Choose in 2025? MAUI, Flutter, or Avalonia?](https://www.tekrevol.com/blogs/which-framework-should-you-choose-maui-flutter-or-avalonia/)
+- [.NET MAUI, Flutter, Avalonia, or React Native: Which is Best for You?](https://www.syncfusion.com/blogs/post/cross-platform-frameworks-comparison)
+- [.NET MAUI vs Flutter vs React Native in 2025](https://wirefuture.com/post/net-maui-vs-flutter-vs-react-native-in-2025)
+- [.NET MAUI vs Flutter vs React Native in 2025](https://kanini.com/blog/net-maui-vs-flutter-vs-react-native/)
