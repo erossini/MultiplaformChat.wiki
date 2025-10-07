@@ -1,12 +1,23 @@
-| Feature / Criteria        | Flutter (Google)                               | React Native (Meta)                                  | .NET MAUI (Microsoft)                                |
-|---------------------------|------------------------------------------------|------------------------------------------------------|------------------------------------------------------|
-| Language                  | Dart                                           | JavaScript / TypeScript                              | C#                                                   |
-| UI Rendering              | Custom engine (Skia/Impeller)                  | Native components via bridge                         | Native UI wrappers (XAML + C#)                       |
-| Performance               | High (compiled to native, no bridge overhead)  | Good, but bridge can introduce latency               | High (native compilation, tight .NET integration)    |
-| Tooling                   | Flutter DevTools, VS Code, Android Studio      | VS Code, WebStorm, React DevTools                    | Visual Studio, .NET CLI, Hot Reload                  |
-| Learning Curve            | Moderate (Dart is niche but clean)             | Easy (JavaScript is widely known)                    | Easy for C#/.NET devs; harder for newcomers          |
-| Community &amp; Ecosystem | Strong, growing plugin ecosystem               | Massive, mature ecosystem with many third-party libs | Growing, backed by .NET ecosystem                    |
-| Platform Support          | Mobile, Web, Desktop, Fuchsia                  | Mobile (Web via Expo), limited desktop               | Mobile, Desktop (Windows/macOS), Web (via Blazor)    |
-| UI Customization          | Full control via widgets                       | Native look &amp; feel, less control                 | Native look with XAML styling                        |
-| Enterprise Readiness      | Used by Google, Alibaba, BMW                   | Used by Meta, Shopify, Microsoft Teams               | Ideal for .NET shops, Azure integration              |
-| Best Use Cases            | Pixel-perfect UIs, startups, design-heavy apps | Quick MVPs, web-to-mobile transitions                | Enterprise apps, internal tools, .NET-heavy projects |
+| Feature / Criteria        | Flutter              | React Native          | .NET MAUI           | Avalonia              | Uno Platform         | Qt/QML             |
+|---------------------------|----------------------|-----------------------|---------------------|-----------------------|----------------------|--------------------|
+| Language                  | Dart                 | JavaScript/TS         | C#                  | C#                    | C#                   | C++ / QML          |
+| UI Rendering              | Custom engine        | Native bridge         | Native handlers     | Custom engine         | Native + WebAssembly | Native + QML       |
+| Performance               | High                 | Moderate              | High                | High                  | High (WASM support)  | High               |
+| Tooling                   | VS Code, DevTools    | VS Code, WebStorm     | Visual Studio       | Visual Studio         | Visual Studio        | Qt Creator         |
+| Platform Support          | Mobile, Web, Desktop | Mobile, Web           | Mobile, Desktop     | Desktop, Mobile, Web  | Mobile, Web, Desktop | Desktop, Mobile    |
+| Web Support               | ✅ Native             | ⚠️ Limited (via Expo) | ⚠️ Blazor (partial) | ✅ via WASM            | ✅ via WASM           | ⚠️ Experimental    |
+| Linux Support             | ✅                    | ⚠️ Community          | ⚠️ Community        | ✅ Native              | ✅ Native             | ✅ Native           |
+| UI Customization          | Full control         | Limited               | Native styling      | Full control (XAML)   | Native + XAML        | Full control (QML) |
+| Community &amp; Ecosystem | Strong               | Massive               | Growing             | Niche but active      | Niche but growing    | Mature             |
+| Best Use Cases            | Design-heavy apps    | MVPs, hybrid apps     | Enterprise tools    | Desktop-first apps    | Web + native reuse   | Industrial apps    |
+| Learning Curve            | Moderate (Dart)      | Easy (JS)             | Easy for C# devs    | Easy for WPF devs     | Easy for UWP devs    | Steep (C++/QML)    |
+| Enterprise Adoption       | Google, BMW          | Meta, Shopify         | Microsoft, Azure    | JetBrains, indie devs | nVent, Siemens       | Autodesk, ABB      |
+
+## Overview
+
+- **Flutter** gives you full control over UI and consistent behavior across platforms—great for your chat app or language-learning tool where design consistency matters.
+- **React Native** is ideal if you want fast onboarding for junior devs or leverage existing web talent.
+- **.NET MAUI** aligns best with your C# expertise and enterprise background—especially if you're integrating with Azure or building internal tools.
+- **Avalonia** is ideal if you want WPF-like control with modern styling and full desktop support. It’s especially strong for internal tools or educational platforms.
+- **Uno Platform** shines when you want to reuse UWP/XAML code across web, mobile, and desktop—great for long-term maintainability.
+- **Qt/QML** is powerful but more common in embedded systems and industrial-grade apps. Might be overkill unless you're targeting hardware integration.
